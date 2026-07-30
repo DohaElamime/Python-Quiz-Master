@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+quiz_data/profile.json
+
+.vscode/
+.idea/
+
+.env
+
+.DS_Store
+Thumbs.db

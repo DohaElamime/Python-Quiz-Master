@@ -1,0 +1,173 @@
+{
+  "easy": [
+    {
+      "question": "Quel est le résultat de 5 + 3 * 2 en Python?",
+      "options": [
+        "11",
+        "16",
+        "10",
+        "13"
+      ],
+      "correct": 0,
+      "explanation": "La multiplication a la priorité sur l'addition: 3*2=6, puis 5+6=11"
+    },
+    {
+      "question": "Quelle fonction utilise-t-on pour afficher du texte en Python?",
+      "options": [
+        "print()",
+        "echo()",
+        "display()",
+        "show()"
+      ],
+      "correct": 0,
+      "explanation": "La fonction print() est utilisée pour afficher du texte en Python"
+    },
+    {
+      "question": "Comment déclare-t-on une variable en Python?",
+      "options": [
+        "var x = 5",
+        "int x = 5",
+        "x = 5",
+        "variable x = 5"
+      ],
+      "correct": 2,
+      "explanation": "Python est typé dynamiquement: on écrit simplement 'x = 5'"
+    },
+    {
+      "question": "Quel mot-clé utilise-t-on pour définir une fonction?",
+      "options": [
+        "function",
+        "def",
+        "func",
+        "define"
+      ],
+      "correct": 1,
+      "explanation": "Le mot-clé 'def' est utilisé pour définir une fonction en Python"
+    },
+    {
+      "question": "Comment commence un commentaire en Python?",
+      "options": [
+        "//",
+        "/*",
+        "#",
+        "<!--"
+      ],
+      "correct": 2,
+      "explanation": "Le symbole # est utilisé pour les commentaires en Python"
+    }
+  ],
+  "medium": [
+    {
+      "question": "Que fait la méthode append() sur une liste?",
+      "options": [
+        "Supprime le dernier élément",
+        "Ajoute un élément à la fin",
+        "Insère un élément au début",
+        "Trie la liste"
+      ],
+      "correct": 1,
+      "explanation": "La méthode append() ajoute un élément à la fin d'une liste"
+    },
+    {
+      "question": "Qu'est-ce qu'un dictionnaire en Python?",
+      "options": [
+        "Une collection ordonnée",
+        "Une collection de paires clé-valeur",
+        "Une collection unique d'éléments",
+        "Un tableau à deux dimensions"
+      ],
+      "correct": 1,
+      "explanation": "Un dictionnaire stocke des données sous forme de paires clé-valeur"
+    },
+    {
+      "question": "Comment gère-t-on les exceptions en Python?",
+      "options": [
+        "try...catch",
+        "try...except",
+        "catch...exception",
+        "error...handle"
+      ],
+      "correct": 1,
+      "explanation": "On utilise try...except pour gérer les exceptions en Python"
+    },
+    {
+      "question": "Que renvoie range(5)?",
+      "options": [
+        "[0, 1, 2, 3, 4, 5]",
+        "[1, 2, 3, 4, 5]",
+        "[0, 1, 2, 3, 4]",
+        "[5]"
+      ],
+      "correct": 2,
+      "explanation": "range(5) génère les nombres de 0 à 4 (5 non inclus)"
+    },
+    {
+      "question": "Comment importe-t-on un module?",
+      "options": [
+        "include module",
+        "import module",
+        "require module",
+        "use module"
+      ],
+      "correct": 1,
+      "explanation": "Le mot-clé 'import' est utilisé pour importer des modules"
+    }
+  ],
+  "hard": [
+    {
+      "question": "Qu'est-ce qu'un décorateur en Python?",
+      "options": [
+        "Une fonction qui modifie d'autres fonctions",
+        "Un type de commentaire",
+        "Une variable spéciale",
+        "Un module intégré"
+      ],
+      "correct": 0,
+      "explanation": "Un décorateur est une fonction qui modifie le comportement d'autres fonctions"
+    },
+    {
+      "question": "Comment crée-t-on un générateur?",
+      "options": [
+        "Avec le mot-clé generator",
+        "En utilisant yield dans une fonction",
+        "Avec la classe Generator",
+        "En important le module generator"
+      ],
+      "correct": 1,
+      "explanation": "On utilise le mot-clé yield dans une fonction pour créer un générateur"
+    },
+    {
+      "question": "Que fait @staticmethod?",
+      "options": [
+        "Crée une méthode de classe",
+        "Crée une méthode d'instance",
+        "Crée une méthode statique",
+        "Crée une propriété"
+      ],
+      "correct": 2,
+      "explanation": "@staticmethod transforme une méthode en méthode statique"
+    },
+    {
+      "question": "Qu'est-ce que le duck typing?",
+      "options": [
+        "Vérification stricte des types",
+        "Si ça marche comme un canard, c'est un canard",
+        "Un design pattern",
+        "Une bibliothèque de tests"
+      ],
+      "correct": 1,
+      "explanation": "Duck typing: on se concentre sur le comportement plutôt que le type"
+    },
+    {
+      "question": "Comment utilise-t-on les context managers?",
+      "options": [
+        "with...as",
+        "try...with",
+        "context...manager",
+        "using...as"
+      ],
+      "correct": 0,
+      "explanation": "On utilise with...as pour les context managers"
+    }
+  ]
+}
